@@ -6,4 +6,9 @@ import { Component } from '@angular/core';
   styleUrl: './piede-pagina.css',
   templateUrl: './piede-pagina.html',
 })
-export class PiedePagina {}
+export class PiedePagina {
+  luogo: String;
+  constructor(){
+    this.luogo = 'Cortile della scuola'
+  }
+}
