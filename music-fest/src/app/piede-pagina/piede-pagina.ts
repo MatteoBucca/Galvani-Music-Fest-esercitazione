@@ -7,8 +7,10 @@ import { Component } from '@angular/core';
   templateUrl: './piede-pagina.html',
 })
 export class PiedePagina {
-  luogo: String;
+  luogo: string;
+  sponsor: string[];
   constructor(){
-    this.luogo = 'Cortile della scuola'
+    this.luogo = 'Cortile della scuola';
+    this.sponsor = ['Pizzeria da Gino', 'Cartoleria Galvani', 'Bar Ricreazione'];
   }
 }
