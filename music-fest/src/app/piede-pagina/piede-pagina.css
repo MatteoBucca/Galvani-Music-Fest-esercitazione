@@ -1,0 +1,10 @@
+.blocco{
+    background-color: #1d1b4c;
+    color:white;
+    text-align: center;
+}
+li{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+}
