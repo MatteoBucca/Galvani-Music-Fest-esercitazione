@@ -1,2 +1,6 @@
-<p>line-up works!</p>
-<app-band-card></app-band-card>
+
+@for(c of band; track c){
+    <app-band-card [nome]="c"></app-band-card>
+}
+
+
